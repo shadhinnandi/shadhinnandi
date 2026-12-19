@@ -1,5 +1,5 @@
 import PageHeader from '../components/ui/PageHeader.jsx';
-import Img from '../components/ui/Img.jsx';
+// import Img from '../components/ui/Img.jsx';
 import { DegreeCard } from '../components/sections/Education.jsx';
 import { profile } from '../data/profile';
 import { schooling } from '../data/education';
@@ -19,11 +19,11 @@ export default function About() {
           <p className="muted">{profile.interests}</p>
         </div>
 
-        <aside className="about__aside">
+        {/* <aside className="about__aside">
           <figure className="about__portrait">
             <Img media={profile.portrait} sizes="390px" />
           </figure>
-        </aside>
+        </aside> */}
       </div>
 
       <div className="container">

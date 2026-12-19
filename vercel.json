@@ -14,7 +14,7 @@
       ]
     },
     {
-      "source": "/((?!documents/|resume/).*)",
+      "source": "/((?!documents/|cv/).*)",
       "headers": [
         {
           "key": "Content-Security-Policy",

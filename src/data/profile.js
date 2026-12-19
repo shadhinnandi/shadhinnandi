@@ -20,22 +20,21 @@ export const profile = {
   headline: 'Final-year Computer Science & Engineering student with a strong interest in teaching and hands-on technical work.',
   // Home "About" section: a short introduction; the About page has the full version.
   profile: [
-    'I am a final-year Computer Science & Engineering student at United International University in Dhaka, expected to graduate in January 2027. Since March 2025 I have worked as an Undergraduate Teaching Assistant in the CSE department, guiding lab sessions in Object-Oriented Programming, Introduction to Computer Systems, Data Structures & Algorithms I and II, Electronics and Microprocessors & Microcontrollers.',
+    'I am a Computer Science and Engineering student at United International University, Dhaka, with a strong interest in academia, applied research, and software development. Since March 2025, I have served as an Undergraduate Teaching Assistant in the Department of Computer Science and Engineering, supporting undergraduate instruction and laboratory activities across six core courses: Object-Oriented Programming, Introduction to Computer Systems, Data Structures and Algorithms I and II, Electronics, and Microprocessors and Microcontrollers. My responsibilities include laboratory guidance, technical assistance, student mentoring, and academic assessment.',
   ],
 
   // About page.
   about: [
-    'I am a final-year Computer Science & Engineering student at United International University in Dhaka, expected to graduate in January 2027. Since March 2025 I have worked as an Undergraduate Teaching Assistant in the CSE department, guiding lab sessions in Object-Oriented Programming, Introduction to Computer Systems, Data Structures & Algorithms I and II, Electronics and Microprocessors & Microcontrollers.',
-    'Most of my project work is full-stack. I have built a Spring Boot and MySQL backend for a multiplayer arena shooter, a React, Express and MySQL platform for student crowdfunding and peer loans, a PHP and MySQL marketplace for farmers, and a MERN-stack disaster-response platform. Two course projects, Vortex Arena and the ARAM river-monitoring prototype, placed 3rd Runner-Up at UIU’s CSE Project Show.',
-    'For my Computer Security course, two teammates and I built SICA, a rule-based detector for mid-session HTTP session hijacking that works from web server access logs alone, evaluated on two public log datasets under the supervision of Dr. Muhammad Nomani Kabir. In 2026 I completed a one-month machine learning internship with CodeAlpha.',
-    'My research work is in AI and computational biology. I am currently working on enhancer–promoter interaction prediction from genomic sequences, and on YOLO-based object detection for trash and waste. I am also interested in bioinformatics, protein representation learning and human-centered AI.',
+    'I am a Computer Science and Engineering student at United International University, Dhaka, with a strong interest in academia, applied research, and software development. Since March 2025, I have served as an Undergraduate Teaching Assistant in the Department of Computer Science and Engineering, supporting undergraduate instruction and laboratory activities across six core courses: Object-Oriented Programming, Introduction to Computer Systems, Data Structures and Algorithms I and II, Electronics, and Microprocessors and Microcontrollers. My responsibilities include laboratory guidance, technical assistance, student mentoring, and academic assessment.',
+    "My software development experience spans full-stack web applications, backend systems, and embedded solutions. I have worked with technologies including Java, Spring Boot, React, Node.js, PHP, MySQL, and MongoDB, developing projects such as Vortex Arena, a real-time multiplayer survival game; Shombhar, a direct farmers marketplace; and a disaster management and coordination platform. I also contributed to ARAM, an embedded river-monitoring prototype integrating sensor data with geospatial visualization. Vortex Arena and ARAM both received Third Runner-Up recognition at UIU's CSE Project Show. Other academic work includes SICA, a rule-based HTTP session hijacking detection system developed from web server access logs as part of a Computer Security course. In 2026, I also completed a virtual Machine Learning Internship with CodeAlpha.",
+    'My research interests lie at the intersection of machine learning, computational biology, and computer vision. My research work spans three completed manuscripts: SLIM, focused on enhancer-promoter interaction prediction and regulatory genomics using memory-augmented architectures and leakage-controlled evaluation; Holo-GeoN, exploring structure-free protein stability prediction through frozen protein language models and graph neural networks; and FloatWaste, investigating real-world aquatic waste detection through a multi-class dataset and confidence-gated hybrid detection-classification framework. Across these projects, I am particularly interested in deep learning, genomic sequence modelling, protein representation learning, robust experimental design, and reproducible computational research.',
   ],
-  interests: 'Outside computing: films, and cooking and trying different cuisines.',
+  interests: 'Beyond computing, I enjoy exploring cinema, cooking, and discovering cuisines from different cultures.',
 
   // Contact
   availability: 'Open to teaching and academic roles, as well as research and software positions.',
   email: 'shadhin332@gmail.com',
-  resume: publicUrl('resume/Shadhin_Nandi_Resume.pdf'),
+  cv: publicUrl('cv/Shadhin_Nandi_CV.pdf'),
 
   // Primary channels appear in the hero and contact panel; secondary ones only
   // on the Contact page.

@@ -21,7 +21,7 @@ and `sitemap.xml`. Without it those are omitted rather than emitted wrong.
   and connections; `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`;
   on Vercel also `frame-ancestors 'none'` and `upgrade-insecure-requests`. The
   policy lives in `vite.config.js` (meta) and `vercel.json` (header); keep them
-  in sync. It is not applied to `/documents/` and `/resume/` so browser PDF
+  in sync. It is not applied to `/documents/` and `/cv/` so browser PDF
   viewers keep working.
 - **No inline scripts or styles** in the HTML, so the CSP needs no
   `'unsafe-inline'`. The theme bootstrap is `public/theme-init.js`.
@@ -38,7 +38,7 @@ and `sitemap.xml`. Without it those are omitted rather than emitted wrong.
 Everything the browser downloads (HTML, JavaScript, CSS, images, and the PDFs
 in `public/`) is public and inspectable. Disabling right-click or DevTools does
 not change that and is deliberately not done. Treat every file under `public/`
-(resume, certificates, recommendation letter, reports) as published.
+(CV, certificates, recommendation letter, reports) as published.
 
 ## Suggested next steps
 

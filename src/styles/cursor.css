@@ -1,3 +1,4 @@
+/*
 :root {
   --cursor-blue: #527bfa;
   --cursor-violet: #865cf6;
@@ -98,6 +99,7 @@
 .custom-cursor--native .custom-cursor__dot {
   opacity: 0;
 }
+*/
 
 [data-cursor-magnetic] {
   transition: translate 220ms var(--ease);
@@ -108,6 +110,7 @@
   color: inherit;
 }
 
+/*
 @media (prefers-color-scheme: dark) {
   .custom-cursor--interactive .custom-cursor__field {
     background: radial-gradient(
@@ -175,10 +178,11 @@
     transparent 100%
   );
 }
+*/
 
 @media (prefers-reduced-motion: reduce) {
-  .custom-cursor__field,
-  .custom-cursor__dot,
+  /* .custom-cursor__field,
+  .custom-cursor__dot, */
   [data-cursor-magnetic] {
     transition: none;
   }

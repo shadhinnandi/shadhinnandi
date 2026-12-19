@@ -5,7 +5,7 @@ import Icon from '../ui/Icon.jsx';
 import ThemeToggle from './ThemeToggle.jsx';
 
 // Floating glass bar: name, primary navigation and the theme toggle.
-// The resume link lives in the home hero.
+// The CV link lives in the home hero.
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);

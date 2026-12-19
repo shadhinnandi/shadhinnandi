@@ -39,8 +39,8 @@ export default function Hero() {
                   </li>
                 ))}
                 <li>
-                  <a className="btn btn--ghost" href={profile.resume} target="_blank" rel="noopener" type="application/pdf" data-cursor-magnetic>
-                    Resume
+                  <a className="btn btn--ghost" href={profile.cv} target="_blank" rel="noopener" type="application/pdf" data-cursor-magnetic>
+                    CV
                     <Icon name="arrowUpRight" />
                     <span className="visually-hidden"> (PDF, opens in a new tab)</span>
                   </a>

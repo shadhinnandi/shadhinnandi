@@ -12,7 +12,7 @@ export const degree = {
   ],
   photo: image(
     'uiu-campus',
-    'United International University campus towers seen across the playing field, with a UIU envelope held in the foreground',
+    'United International University campus building and green playing field in Dhaka',
   ),
 };
 
